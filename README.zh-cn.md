@@ -32,7 +32,7 @@
 <div style="display: flex; flex-direction: column; gap: 2px;">
   <div align="center">
     <b>编程语言</b><br/>
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,javascript,typescript" />
+    <img src="https://skillicons.dev/icons?i=py,js,ts" />
   </div>
 
   <div align="center">
@@ -42,12 +42,13 @@
 
   <div align="center">
     <b>后端与数据库</b><br/>
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,nodejs,express,postgres,mysql,sqlite,redis,sequelize" />
+    <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mysql,sqlite,redis,sequelize" />
   </div>
 
   <div align="center">
     <b>工具与云服务</b><br/>
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,docker,azure,cloudflare,playwright" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,azure,cloudflare" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" />
   </div>
 </div>
 
