@@ -6,11 +6,7 @@
 
 <h1 align="center">Hans Valerie (Yoruxyv)</h1>
 
-<p align="center">我是一名在印度尼西亚的开发者，开发 Web 应用和开发者工具，也参与开源项目。</p>
-
-<p align="center">
-  <a href="https://yoruxyv.dev/"><strong>作品集 · yoruxyv.dev</strong></a>
-</p>
+<p align="center">我是一名在印度尼西亚学习计算机科学的学生，也从事软件开发。</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Yoruxyv&color=ff69b4&style=round&abbreviated=true" alt="个人资料浏览次数">
@@ -28,17 +24,15 @@
   </a>
 </p>
 
-<p align="center">这份交互式作品集把文森特·梵高的《星月夜》带进了浏览器。画里的村庄还有几扇窗亮着灯。你可以打开一扇，也可以直接去看我的项目和开源贡献。</p>
+<p align="center">这是一份交互式开发者作品集，灵感来自文森特·梵高的<em>《星月夜》</em>和 Yorushika 的音乐。画里的村庄还有几扇窗亮着灯。</p>
 
-<p align="center">梵高的画与 Yorushika 的音乐为这份作品提供了灵感。</p>
-
-<p align="center"><a href="https://yoruxyv.dev/">访问作品集</a> · <a href="https://github.com/Yoruxyv/yoruxyv-portfolio-web">查看源代码</a></p>
+<p align="center"><a href="https://yoruxyv.dev/">探索夜色</a> · <a href="https://github.com/Yoruxyv/yoruxyv-portfolio-web">查看源代码</a></p>
 
 <h2 align="center">🔭 关于我</h2>
 
-<p align="center">我关注软件工程中的架构、测试、性能与无障碍体验。我开发 Web 应用、API 和开发者工具，也通过创意编程探索艺术作品如何回应观看它的人。</p>
+<p align="center">我开发 Web 应用、API 和开发者工具，也关注软件架构、性能、测试和无障碍体验。</p>
 
-<p align="center">我通过代码、文档和本地化参与开源，自己的项目包括 Semantix 和 RepoDitor。</p>
+<p align="center">我通过代码、文档和本地化参与开源。我的项目包括 Semantix 和 RepoDitor。</p>
 
 <h2 align="center">✨ 精选项目</h2>
 

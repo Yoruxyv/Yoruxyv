@@ -6,11 +6,7 @@
 
 <h1 align="center">Hans Valerie (Yoruxyv)</h1>
 
-<p align="center">Saya pengembang yang berbasis di Indonesia. Saya membuat aplikasi web dan alat bantu pengembang, serta berkontribusi pada proyek sumber terbuka.</p>
-
-<p align="center">
-  <a href="https://yoruxyv.dev/"><strong>Portofolio · yoruxyv.dev</strong></a>
-</p>
+<p align="center">Saya mahasiswa Ilmu Komputer dan pengembang yang berbasis di Indonesia.</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Yoruxyv&color=ff69b4&style=round&abbreviated=true" alt="Jumlah kunjungan profil">
@@ -28,17 +24,15 @@
   </a>
 </p>
 
-<p align="center">Portofolio interaktif ini membawa lukisan <em>Malam Berbintang</em> karya Vincent van Gogh ke peramban. Beberapa jendela di desa dalam lukisan masih menyala. Kamu bisa membuka salah satunya atau langsung melihat proyek dan kontribusi sumber terbuka saya.</p>
+<p align="center">Portofolio pengembang interaktif yang terinspirasi oleh lukisan <em>Malam Berbintang</em> karya Vincent van Gogh dan musik Yorushika. Beberapa jendela di desa dalam lukisan masih menyala.</p>
 
-<p align="center">Lukisan Van Gogh dan musik Yorushika menginspirasi pengalaman ini.</p>
-
-<p align="center"><a href="https://yoruxyv.dev/">Kunjungi portofolio</a> · <a href="https://github.com/Yoruxyv/yoruxyv-portfolio-web">Lihat kode sumber</a></p>
+<p align="center"><a href="https://yoruxyv.dev/">Jelajahi malam</a> · <a href="https://github.com/Yoruxyv/yoruxyv-portfolio-web">Lihat kode sumber</a></p>
 
 <h2 align="center">🔭 Tentang Saya</h2>
 
-<p align="center">Saya tertarik pada rekayasa perangkat lunak, mulai dari arsitektur dan pengujian hingga kinerja dan aksesibilitas. Saya mengerjakan aplikasi web, API, dan alat bantu pengembang. Lewat pemrograman kreatif, saya menjajaki bagaimana karya seni bisa merespons orang yang melihatnya.</p>
+<p align="center">Saya membuat aplikasi web, API, dan alat bantu pengembang, dengan minat pada arsitektur perangkat lunak, kinerja, pengujian, dan aksesibilitas.</p>
 
-<p align="center">Saya berkontribusi pada proyek sumber terbuka melalui kode, dokumentasi, dan pelokalan. Proyek saya sendiri antara lain Semantix dan RepoDitor.</p>
+<p align="center">Saya berkontribusi pada proyek sumber terbuka melalui kode, dokumentasi, dan pelokalan. Proyek saya mencakup Semantix dan RepoDitor.</p>
 
 <h2 align="center">✨ Proyek Unggulan</h2>
 

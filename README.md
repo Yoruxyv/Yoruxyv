@@ -6,11 +6,7 @@
 
 <h1 align="center">Hans Valerie (Yoruxyv)</h1>
 
-<p align="center">I’m a developer based in Indonesia. I build web applications and developer tools, and contribute to open source.</p>
-
-<p align="center">
-  <a href="https://yoruxyv.dev/"><strong>Portfolio · yoruxyv.dev</strong></a>
-</p>
+<p align="center">Computer Science student and developer based in Indonesia.</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Yoruxyv&color=ff69b4&style=round&abbreviated=true" alt="Profile view count">
@@ -28,17 +24,15 @@
   </a>
 </p>
 
-<p align="center">My interactive developer portfolio brings Vincent van Gogh’s <em>The Starry Night</em> into the browser. A few windows in the painted village are still lit. Open one, or head straight to my projects and open-source work.</p>
+<p align="center">An interactive developer portfolio inspired by Vincent van Gogh's <em>The Starry Night</em> and the music of Yorushika. A few windows in the painted village are still lit.</p>
 
-<p align="center">Van Gogh’s painting and Yorushika’s music inspired the experience.</p>
-
-<p align="center"><a href="https://yoruxyv.dev/">Visit the portfolio</a> · <a href="https://github.com/Yoruxyv/yoruxyv-portfolio-web">View source</a></p>
+<p align="center"><a href="https://yoruxyv.dev/">Explore the night</a> · <a href="https://github.com/Yoruxyv/yoruxyv-portfolio-web">View source</a></p>
 
 <h2 align="center">🔭 About Me</h2>
 
-<p align="center">I’m interested in software engineering, from architecture and testing to performance and accessibility. I work on web applications, APIs, and developer tools, and use creative coding to explore how artwork can respond to the people viewing it.</p>
+<p align="center">I build web applications, APIs and developer tools, with an interest in software architecture, performance, testing and accessibility.</p>
 
-<p align="center">I contribute to open source through code, documentation, and localization. My own projects include Semantix and RepoDitor.</p>
+<p align="center">I contribute to open source through code, documentation and localization. My projects include Semantix and RepoDitor.</p>
 
 <h2 align="center">✨ Featured Projects</h2>
 
