@@ -4,69 +4,76 @@
   <a href="./README.zh-cn.md">中文</a>
 </p>
 
-<div align="center">
+<h1 align="center">Hans Valerie (Yoruxyv)</h1>
+
+<p align="center">Saya pengembang yang berbasis di Indonesia. Saya membuat aplikasi web dan alat bantu pengembang, serta berkontribusi pada proyek sumber terbuka.</p>
+
+<p align="center">
+  <a href="https://yoruxyv.dev/"><strong>Portofolio · yoruxyv.dev</strong></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Yoruxyv&color=ff69b4&style=round&abbreviated=true" alt="Jumlah kunjungan profil">
+  <img src="https://wakatime.com/badge/user/23f3d64a-9d3a-46c1-b3d4-7fce4abee794.svg?style=flat&color=ff69b4" alt="Aktivitas pemrograman di WakaTime">
+</p>
+
+<h2 align="center">A Living Starry Night</h2>
+
+<p align="center">
+  <a href="https://yoruxyv.dev/">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/v1.0.0/docs/assets/showcase/living-painting.webp">
+      <img src="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/v1.0.0/docs/assets/starry-night-hero.webp" alt="Portofolio Hans Valerie di samping langit biru yang berpusar dan desa bercahaya dalam lukisan Malam Berbintang karya Vincent van Gogh">
+    </picture>
+  </a>
+</p>
+
+<p align="center">Portofolio interaktif ini membawa lukisan <em>Malam Berbintang</em> karya Vincent van Gogh ke peramban. Beberapa jendela di desa dalam lukisan masih menyala. Kamu bisa membuka salah satunya atau langsung melihat proyek dan kontribusi sumber terbuka saya.</p>
+
+<p align="center">Lukisan Van Gogh dan musik Yorushika menginspirasi pengalaman ini.</p>
+
+<p align="center"><a href="https://yoruxyv.dev/">Kunjungi portofolio</a> · <a href="https://github.com/Yoruxyv/yoruxyv-portfolio-web">Lihat kode sumber</a></p>
+
+<h2 align="center">🔭 Tentang Saya</h2>
+
+<p align="center">Saya tertarik pada rekayasa perangkat lunak, mulai dari arsitektur dan pengujian hingga kinerja dan aksesibilitas. Saya mengerjakan aplikasi web, API, dan alat bantu pengembang. Lewat pemrograman kreatif, saya menjajaki bagaimana karya seni bisa merespons orang yang melihatnya.</p>
+
+<p align="center">Saya berkontribusi pada proyek sumber terbuka melalui kode, dokumentasi, dan pelokalan. Proyek saya sendiri antara lain Semantix dan RepoDitor.</p>
+
+<h2 align="center">✨ Proyek Unggulan</h2>
 
 <div align="center">
-
-## 🔭 Tentang Saya
-
-<div style="display: inline-block; text-align: left;">
-<picture><img src="https://komarev.com/ghpvc/?username=Yoruxyv&color=ff69b4&style=round&abbreviated=true" /></picture>
-<picture><img src="https://wakatime.com/badge/user/23f3d64a-9d3a-46c1-b3d4-7fce4abee794.svg?style=flat&color=ff69b4"></picture>
-
-<br>
-💻 Mahasiswa Teknik Informatika yang mendalami pengembangan full-stack dan rekayasa backend. <br>
-⚙️ Mengembangkan aplikasi web, API, dan alat bantu pengembangan. <br>
-🌱 Berkontribusi pada proyek open source melalui kode, dokumentasi, dan lokalisasi. <br>
-🧠 Mengembangkan Semantix dan memelihara RepoDitor. <br>
-🔧 Tertarik pada arsitektur perangkat lunak, pengujian, dan pengembangan sistem yang andal.
-</div>
-
-</div>
-
-
-<div align="center">
-
-## 🛠 Teknologi
-
-<div style="display: flex; flex-direction: column; gap: 2px;">
-  <div align="center">
-    <b>Bahasa Pemrograman</b><br/>
-    <img src="https://skillicons.dev/icons?i=py,js,ts" />
-  </div>
-
-  <div align="center">
-    <b>Frontend</b><br/>
-    <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
-  </div>
-
-  <div align="center">
-    <b>Backend & Basis Data</b><br/>
-    <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mysql,sqlite,redis,sequelize" />
-  </div>
-
-  <div align="center">
-    <b>Perangkat & Cloud</b><br/>
-    <img src="https://skillicons.dev/icons?i=git,github,docker,azure,cloudflare" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" />
-  </div>
-</div>
-
-</div>
-
-<div align="center">
-
-## ✨ Proyek Unggulan
 
 [![RepoDitor](https://github-stats-extended-frontend-jade.vercel.app/api/pin/?username=Yoruxyv&repo=RepoDitor&theme=omni&show_owner=true&border_color=B947B1&border_radius=20&description_lines_count=3)](https://github.com/Yoruxyv/RepoDitor) [![Semantix](https://github-stats-extended-frontend-jade.vercel.app/api/pin/?username=Yoruxyv&repo=Semantix&theme=omni&show_owner=true&border_color=B947B1&border_radius=20&description_lines_count=3)](https://github.com/Yoruxyv/Semantix)
 
 </div>
 
-<div align="center">
+<h2 align="center">🛠 Teknologi</h2>
 
-## 📊 Statistik GitHub
+<p align="center">
+  <strong>Bahasa Pemrograman</strong><br>
+  <img src="https://skillicons.dev/icons?i=py,js,ts" alt="Python, JavaScript, TypeScript">
+</p>
 
-<p>
+<p align="center">
+  <strong>Frontend</strong><br>
+  <img src="https://skillicons.dev/icons?i=html,css,astro,react,vite,tailwind" alt="HTML, CSS, Astro, React, Vite, Tailwind CSS">
+</p>
+
+<p align="center">
+  <strong>Backend &amp; Basis Data</strong><br>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mysql,sqlite,redis,sequelize" alt="FastAPI, Node.js, Express, PostgreSQL, MySQL, SQLite, Redis, Sequelize">
+</p>
+
+<p align="center">
+  <strong>Perangkat &amp; Cloud</strong><br>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,azure,cloudflare" alt="Git, GitHub, Docker, Azure, Cloudflare">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" />
+</p>
+
+<h2 align="center">📊 Statistik GitHub</h2>
+
+<p align="center">
   <picture>
     <source
       media="(max-width: 768px)"
@@ -90,27 +97,23 @@
       alt="Bahasa pemrograman yang paling sering digunakan Hans Valerie"
     />
   </picture>
-
-  <picture>
-    <img
-      height="165"
-      src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Yoruxyv&theme=tokyonight&background=161b22&ring=60a5fa&fire=7dd3fc&currStreakLabel=60a5fa&sideNums=38bdf8&sideLabels=60a5fa&dates=94a3b8&border=3b82f6&stroke=0ea5e9&border_radius=20&locale=en"
-      alt="Statistik rangkaian kontribusi GitHub Hans Valerie"
-    />
-  </picture>
 </p>
 
-</div>
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Yoruxyv&theme=tokyonight&background=161b22&ring=60a5fa&fire=7dd3fc&currStreakLabel=60a5fa&sideNums=38bdf8&sideLabels=60a5fa&dates=94a3b8&border=3b82f6&stroke=0ea5e9&border_radius=20&locale=en"
+    alt="Statistik rangkaian kontribusi GitHub Hans Valerie"
+  />
+</p>
 
-<div align="center">
-
-## 🌐 Media Sosial
+<h2 align="center">🌐 Media Sosial</h2>
 
 <p align="center">
   <a href="mailto:metsuwork@gmail.com">
     <img src="https://cdn.jsdelivr.net/gh/Yoruxyv/Yoruxyv@main/assets/socials/gmail.png" alt="Gmail" width="38"/>
   </a>
-  <a href="https://discord.com/">
+  <a href="https://discord.com/users/955268891125375036">
     <img src="https://cdn.jsdelivr.net/gh/Yoruxyv/Yoruxyv@main/assets/socials/discord.svg" alt="Discord" width="38"/>
   </a>
   <a href="https://t.me/HansValerie">
@@ -123,5 +126,3 @@
     <img src="https://cdn.jsdelivr.net/gh/Yoruxyv/Yoruxyv@main/assets/socials/linkedin.svg" alt="LinkedIn" width="38"/>
   </a>
 </p>
-
-</div>
