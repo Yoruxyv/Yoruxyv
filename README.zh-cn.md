@@ -18,8 +18,8 @@
 <p align="center">
   <a href="https://yoruxyv.dev/">
     <picture>
-      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/v1.0.0/docs/assets/showcase/living-painting.webp">
-      <img src="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/v1.0.0/docs/assets/starry-night-hero.webp" alt="Hans Valerie 的作品集，旁边是文森特·梵高《星月夜》中旋动的蓝色夜空和亮着灯的村庄">
+      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/refs/heads/chore/readme-showcase/current/living-painting.webp">
+      <img src="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/refs/heads/chore/readme-showcase/current/starry-night-hero.webp" alt="Hans Valerie 的作品集，旁边是文森特·梵高《星月夜》中旋动的蓝色夜空和亮着灯的村庄">
     </picture>
   </a>
 </p>
