@@ -18,8 +18,8 @@
 <p align="center">
   <a href="https://yoruxyv.dev/">
     <picture>
-      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/v1.0.0/docs/assets/showcase/living-painting.webp">
-      <img src="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/v1.0.0/docs/assets/starry-night-hero.webp" alt="Portofolio Hans Valerie di samping langit biru yang berpusar dan desa bercahaya dalam lukisan Malam Berbintang karya Vincent van Gogh">
+      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/refs/heads/chore/readme-showcase/current/living-painting.webp">
+      <img src="https://raw.githubusercontent.com/Yoruxyv/yoruxyv-portfolio-web/refs/heads/chore/readme-showcase/current/starry-night-hero.webp" alt="Portofolio Hans Valerie di samping langit biru yang berpusar dan desa bercahaya dalam lukisan Malam Berbintang karya Vincent van Gogh">
     </picture>
   </a>
 </p>
